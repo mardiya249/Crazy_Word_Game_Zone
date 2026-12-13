@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Photo Gallery — Crazy World Fun Zone | Reliance Mall, Rajkot</title>
+  <link rel="icon" type="image/png" href="logo.png" />
+  <meta
+    name="description"
+    content="Explore real photos of Crazy World Fun Zone at 2nd Floor, Reliance Mall, Rajkot — entrance arch, arcade games, AIR FX air hockey, kids soft play area, and 3-seat VR motion simulators."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Noto+Sans+Gujarati:wght@400;500;600;700&family=Outfit:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Ambient Background Glows -->
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="glow glow-cyan"></div>
+    <div class="glow glow-magenta"></div>
+    <div class="glow glow-gold"></div>
+  </div>
+
+  <!-- Navigation Header -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-label="Crazy World Fun Zone Home">
+        <img
+          src="logo.png"
+          alt="Crazy World Fun Zone Logo"
+          class="brand-logo"
+        />
+        <span class="brand-text">
+          <small data-i18n="brandSub">Fun Zone • Rajkot</small>
+        </span>
+      </a>
+
+      <nav class="main-nav" id="mainNav" aria-label="Primary Navigation">
+        <a href="index.html#attractions" data-i18n="navAttractions">Attractions</a>
+        <a href="gallery.html" class="nav-active" data-i18n="navGallery">Gallery</a>
+        <a href="index.html#parties" data-i18n="navParties">Parties & Outings</a>
+        <a href="index.html#reviews" data-i18n="navReviews">Reviews</a>
+        <a href="index.html#location" data-i18n="navLocation">Location & Hours</a>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          class="lang-toggle"
+          id="langToggle"
+          aria-label="Switch Language between English and Gujarati"
+        >
+          <span class="lang-pill active" data-lang="en">EN</span>
+          <span class="lang-pill" data-lang="gu">ગુજ</span>
+        </button>
+
+        <a href="tel:+917435086000" class="btn btn-primary btn-sm hide-mobile">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z" />
+          </svg>
+          <span data-i18n="ctaCall">Call Now</span>
+        </a>
+
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menuToggle"
+          aria-label="Toggle Menu"
+          aria-expanded="false"
+          aria-controls="mobileDrawer"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Drawer -->
+    <div class="mobile-drawer" id="mobileDrawer" hidden>
+      <a href="index.html#attractions" data-i18n="navAttractions">Attractions</a>
+      <a href="gallery.html" class="nav-active" data-i18n="navGallery">Gallery</a>
+      <a href="index.html#parties" data-i18n="navParties">Parties & Outings</a>
+      <a href="index.html#reviews" data-i18n="navReviews">Reviews</a>
+      <a href="index.html#location" data-i18n="navLocation">Location & Hours</a>
+      <div class="mobile-drawer-cta">
+        <a href="tel:+917435086000" class="btn btn-primary btn-block" data-i18n="ctaCallFull">Call +91 74350 86000</a>
+        <a
+          href="https://maps.app.goo.gl/2yBMwF1jMDzvSqGh9"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn-outline btn-block"
+          data-i18n="ctaDirections"
+        >
+          Get Directions
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Gallery Page Header -->
+    <section class="gallery-hero">
+      <div class="container">
+        <div class="gallery-top reveal">
+          <div>
+            <nav class="breadcrumb" aria-label="Breadcrumb">
+              <a href="index.html" data-i18n="crumbHome">Home</a>
+              <span aria-hidden="true">/</span>
+              <span data-i18n="navGallery">Gallery</span>
+            </nav>
+            <h1 class="gallery-page-title">
+              <span data-i18n="galTitle">Inside Crazy World</span>
+              <span class="gradient-text" data-i18n="galTitleAccent">Photo Gallery</span>
+            </h1>
+            <p class="section-subtitle" data-i18n="galSubtitle">
+              Real photos from Google Maps of Crazy World Fun Zone (2nd Floor, Reliance Mall, Rajkot) — explore the rainbow entrance arch, arcade floor, kids soft-play zone, and VR motion simulators.
+            </p>
+          </div>
+
+          <div class="gallery-top-actions">
+            <a
+              href="https://maps.app.goo.gl/2yBMwF1jMDzvSqGh9"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-outline"
+            >
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                <circle cx="12" cy="10" r="3" />
+              </svg>
+              <span data-i18n="galMapsBtn">View More on Google Maps</span>
+            </a>
+            <a href="index.html" class="btn btn-primary" data-i18n="galBackHome">Back to Home</a>
+          </div>
+        </div>
+
+        <!-- Gallery Toolbar -->
+        <div class="gallery-toolbar reveal">
+          <span class="gallery-hint" data-i18n="galHint">23 Photos • Click any photo to view full screen</span>
+        </div>
+
+        <!-- Photo Grid -->
+        <div class="gallery-grid" id="galleryGrid">
+          <!-- Photo 1: Entrance -->
+          <figure class="gallery-card reveal">
+            <button type="button" class="gallery-card-btn" data-index="0" aria-label="Open full view of Grand Rainbow Entrance Arch">
+              <div class="gallery-card-media">
+                <img src="hero-arcade.jpg" alt="Crazy World Fun Zone grand rainbow entrance arch inside Reliance Mall Rajkot" loading="eager" />
+              </div>
+              <figcaption class="gallery-card-caption">
+                <h2 data-i18n="galP1Title">Crazy World Rainbow Entrance</h2>
+                <p data-i18n="galP1Desc">Glowing neon Crazy World arch welcoming families on the 2nd Floor of Reliance Mall.</p>
+              </figcaption>
+            </button>
+          </figure>
+
+          <!-- Photo 2: Arcade Floor -->
+          <figure class="gallery-card reveal">
+            <button type="button" class="gallery-card-btn" data-index="1" aria-label="Open full view of Arcade & Redemption Games Floor">
+              <div class="gallery-card-media">
+                <img src="arcade-real-1.jpg" alt="Indoor arcade floor with gaming cabinets, claw machine, and seating" loading="lazy" />
+              </div>
+              <figcaption class="gallery-card-caption">
+                <h2 data-i18n="galP2Title">Arcade & Redemption Floor</h2>
+                <p data-i18n="galP2Desc">Brightly lit arcade cabinets, prize capsule machines, and cushioned gaming floor.</p>
+              </figcaption>
+            </button>
+          </figure>
+
+          <!-- Photo 3: Air Hockey -->
+          <figure class="gallery-card reveal">
+            <button type="button" class="gallery-card-btn" data-index="2" aria-label="Open full view of AIR FX Air Hockey Tables">
+              <div class="gallery-card-media">
+                <img src="arcade-real-2.jpg" alt="AIR FX Air Hockey tables with LED lighting at Crazy World Fun Zone" loading="lazy" />
+              </div>
+              <figcaption class="gallery-card-caption">
+                <h2 data-i18n="galP3Title">AIR FX Air Hockey Arena</h2>
+                <p data-i18n="galP3Desc">LED-lit dual Air Hockey tables for fast-paced family & friend face-offs.</p>
+              </figcaption>
+            </button>
+          </figure>
+
+          <!-- Photo 4: Kids Play Fence -->
+          <figure class="gallery-card reveal">
+            <button type="button" class="gallery-card-btn" data-index="3" aria-label="Open full view of Kids & Toddlers Play Area Entrance">
+              <div class="gallery-card-media">
+                <img src="kids-playzone.jpg" alt="Kids and toddlers soft-play area with colorful fence, LED arches, and ball pit" loading="lazy" />
+              </div>
+              <figcaption class="gallery-card-caption">
+                <h2 data-i18n="galP4Title">Kids & Toddlers Soft-Play Zone</h2>
+                <p data-i18n="galP4Desc">Colorful fenced enclosure with glowing LED arches, ball pit, and toddler playhouse.</p>
+              </figcaption>
+            </button>
+          </figure>
+
+          <!-- Photo 5: Kids Inside -->
+          <figure class="gallery-card reveal">
+            <button type="button" class="gallery-card-btn" data-index="4" aria-label="Open full view of Kids Soft-Play Palm Tree & Slides">
+              <div class="gallery-card-media">
+                <img src="kids-playzone-2.jpg" alt="Inside view of Crazy World kids play area with palm tree, ball pit, and slides" loading="lazy" />
+              </div>
+              <figcaption class="gallery-card-caption">
+                <h2 data-i18n="galP5Title">Ball Pit, Slides & Rides</h2>
+                <p data-i18n="galP5Desc">Soft carpeted floor with toddler slides, rocking rides, and cushioned play structures.</p>
+              </figcaption>
+            </button>
+          </figure>
+
+          <!-- Photo 6: VR Wide -->
+          <figure class="gallery-card reveal">
+            <button type="button" class="gallery-card-btn" data-index="5" aria-label="Open full view of VR Motion Simulator & VR Station">
+              <div class="gallery-card-media">
+                <img src="vr-real-1.jpg" alt="3-seat VR motion simulator pod and standing VR Play Station" loading="lazy" />
+              </div>
+              <figcaption class="gallery-card-caption">
+                <h2 data-i18n="galP6Title">3-Seat VR Pod & VR Play Station</h2>
+                <p data-i18n="galP6Desc">Motion-synchronized 3-seater VR simulator alongside the standing VR Play Station.</p>
+              </figcaption>
+            </button>
+          </figure>
+
+          <!-- Photo 7: VR Front -->
+          <figure class="gallery-card reveal">
+            <button type="button" class="gallery-card-btn" data-index="6" aria-label="Open full view of 3-Seat VR Motion Simulator">
+              <div class="gallery-card-media">
+                <img src="vr-real-2.jpg" alt="Front view of the 3-seat VR Motion Simulator at Crazy World Fun Zone" loading="lazy" />
+              </div>
+              <figcaption class="gallery-card-caption">
+                <h2 data-i18n="galP7Title">VR Motion Simulator</h2>
+                <p data-i18n="galP7Desc">Immersive virtual reality headsets and motion seats under the rainbow clouds banner.</p>
+              </figcaption>
+            </button>
+          </figure>
+
+          <!-- Photo 8: Entrance Wide -->
+          <figure class="gallery-card reveal">
+            <button type="button" class="gallery-card-btn" data-index="7" aria-label="Open full view of Crazy World Main Corridor & Rainbow Arch">
+              <div class="gallery-card-media">
+                <img src="gal-entrance-wide.jpg" alt="Crazy World Fun Zone rainbow entrance arch and card kiosk inside Reliance Mall" loading="lazy" />
+              </div>
+              <figcaption class="gallery-card-caption">
+                <h2 data-i18n="galP8Title">Main Entrance & Card Kiosk</h2>
+                <p data-i18n="galP8Desc">Full view of the Crazy World rainbow entrance, LED arches, and play-card counter.</p>
+              </figcaption>
+            </button>
+          </figure>
+
+          <!-- Photo 9: Trampoline & Balloon Shooting -->
+          <figure class="gallery-card reveal">
+            <button type="button" class="gallery-card-btn" data-index="8" aria-label="Open full view of Trampoline & Balloon Shooting">
+              <div class="gallery-card-media">
+                <img src="gal-trampoline-balloon.jpg" alt="Trampoline jumping arena and Balloon Shooting stall at Crazy World Fun Zone" loading="lazy" />
+              </div>
+              <figcaption class="gallery-card-caption">
+                <h2 data-i18n="galP9Title">Trampoline & Balloon Shooting</h2>
+                <p data-i18n="galP9Desc">Safety-netted kids trampoline right next to the colorful Balloon Shooting prize booth.</p>
+              </figcaption>
+            </button>
+          </figure>
+
+          <!-- Photo 10: Kids Mini Train -->
+          <figure class="gallery-card reveal">
+            <button type="button" class="gallery-card-btn" data-index="9" aria-label="Open full view of Kids Mini Train Ride">
+              <div class="gallery-card-media">
+                <img src="gal-kids-train.jpg" alt="Kids mini train ride on LED-lit track near INOX at Reliance Mall" loading="lazy" />
+              </div>
+              <figcaption class="gallery-card-caption">
+                <h2 data-i18n="galP10Title">Kids Mini Train Ride</h2>
+                <p data-i18n="galP10Desc">Colorful cartoon train ride running along an LED-lit track right across from INOX.</p>
+              </figcaption>
+            </button>
+          </figure>
+
+          <!-- Photo 11: Kids Ride-On Cars -->
+          <figure class="gallery-card reveal">
+            <button type="button" class="gallery-card-btn" data-index="10" aria-label="Open full view of Kids Ride-On Cars & LED Walkways">
+              <div class="gallery-card-media">
+                <img src="gal-kids-cars.jpg" alt="Lineup of kids electric ride-on jeeps and cars outside Crazy World arches" loading="lazy" />
+              </div>
+              <figcaption class="gallery-card-caption">
+                <h2 data-i18n="galP11Title">Kids Ride-On Cars & Jeeps</h2>
+                <p data-i18n="galP11Desc">Battery-powered mini jeeps, cars, and bikes lined up along the glowing LED arches.</p>
+              </figcaption>
+            </button>
+          </figure>
+
+          <!-- Photo 12: Spinning Space Pod -->
+          <figure class="gallery-card reveal">
+            <button type="button" class="gallery-card-btn" data-index="11" aria-label="Open full view of Spinning Space Pod Kiddie Ride">
+              <div class="gallery-card-media">
+                <img src="gal-spinning-pod.jpg" alt="Interactive spinning kiddie ride pod with display screen and lights" loading="lazy" />
+              </div>
+              <figcaption class="gallery-card-caption">
+                <h2 data-i18n="galP12Title">Interactive Kiddie Pod Ride</h2>
+                <p data-i18n="galP12Desc">Multi-seat spinning kiddie ride with built-in interactive game screen and LEDs.</p>
+              </figcaption>
+            </button>
+          </figure>
+
+          <!-- Photo 13: Spaceship VR Capsule -->
+          <figure class="gallery-card reveal">
+            <button type="button" class="gallery-card-btn" data-index="12" aria-label="Open full view of Spaceship Egg VR Ride">
+              <div class="gallery-card-media">
+                <img src="gal-spaceship-pod.jpg" alt="Glowing neon spaceship VR simulator capsule at Crazy World Fun Zone" loading="lazy" />
+              </div>
+              <figcaption class="gallery-card-caption">
+                <h2 data-i18n="galP13Title">Spaceship Capsule VR Ride</h2>
+                <p data-i18n="galP13Desc">Futuristic LED-lit rocket pod ride with interactive screen inside the main floor.</p>
+              </figcaption>
+            </button>
+          </figure>
+
+          <!-- Photo 14: Ducati Bike Racing -->
+          <figure class="gallery-card reveal">
+            <button type="button" class="gallery-card-btn" data-index="13" aria-label="Open full view of Dual Moto Bike Racing Simulators">
+              <div class="gallery-card-media">
+                <img src="gal-bike-racing.jpg" alt="Twin Ducati style arcade motorbike racing simulators" loading="lazy" />
+              </div>
+              <figcaption class="gallery-card-caption">
+                <h2 data-i18n="galP14Title">Twin Moto Bike Racing</h2>
+                <p data-i18n="galP14Desc">Head-to-head motorbike racing simulators with neon floor platforms and twin screens.</p>
+              </figcaption>
+            </button>
+          </figure>
+
+          <!-- Photo 15: Shooting Arcade -->
+          <figure class="gallery-card reveal">
+            <button type="button" class="gallery-card-btn" data-index="14" aria-label="Open full view of Dual Blaster Shooting Arcade">
+              <div class="gallery-card-media">
+                <img src="gal-shooting-arcade.jpg" alt="Dual-player blaster shooting arcade cabinet with mounted guns" loading="lazy" />
+              </div>
+              <figcaption class="gallery-card-caption">
+                <h2 data-i18n="galP15Title">Co-Op Blaster Shooting Arcade</h2>
+                <p data-i18n="galP15Desc">Dual mounted blaster cannons with big twin-screen action gaming.</p>
+              </figcaption>
+            </button>
+          </figure>
+
+          <!-- Photo 16: Crazy Squirting 3 -->
+          <figure class="gallery-card reveal">
+            <button type="button" class="gallery-card-btn" data-index="15" aria-label="Open full view of Crazy Squirting 3 Arcade">
+              <div class="gallery-card-media">
+                <img src="gal-crazy-squirting.jpg" alt="Crazy Squirting 3 two-player water shooting arcade game" loading="lazy" />
+              </div>
+              <figcaption class="gallery-card-caption">
+                <h2 data-i18n="galP16Title">Crazy Squirting 3 Water Game</h2>
+                <p data-i18n="galP16Desc">Two-player cartoon water-blaster arcade favorite for kids and families.</p>
+              </figcaption>
+            </button>
+          </figure>
+
+          <!-- Photo 17: Passion Blasting -->
+          <figure class="gallery-card reveal">
+            <button type="button" class="gallery-card-btn" data-index="16" aria-label="Open full view of Passion Blasting Ball Toss Game">
+              <div class="gallery-card-media">
+                <img src="gal-passion-blasting.jpg" alt="Passion Blasting ball-throw ticket redemption game" loading="lazy" />
+              </div>
+              <figcaption class="gallery-card-caption">
+                <h2 data-i18n="galP17Title">Passion Blasting Ticket Game</h2>
+                <p data-i18n="galP17Desc">Smash targets on the digital screen to score bonus points and win tickets.</p>
+              </figcaption>
+            </button>
+          </figure>
+
+          <!-- Photo 18: King of the Hammer -->
+          <figure class="gallery-card reveal">
+            <button type="button" class="gallery-card-btn" data-index="17" aria-label="Open full view of King of the Hammer Strength Game">
+              <div class="gallery-card-media">
+                <img src="gal-hammer-king.jpg" alt="King of the Hammer high-striker arcade machine" loading="lazy" />
+              </div>
+              <figcaption class="gallery-card-caption">
+                <h2 data-i18n="galP18Title">King of the Hammer</h2>
+                <p data-i18n="galP18Desc">Test your strength and light up the LED meter to beat the high score.</p>
+              </figcaption>
+            </button>
+          </figure>
+
+          <!-- Photo 19: Boxer Punching -->
+          <figure class="gallery-card reveal">
+            <button type="button" class="gallery-card-btn" data-index="18" aria-label="Open full view of Boxer Punching Machine">
+              <div class="gallery-card-media">
+                <img src="gal-boxer-punch.jpg" alt="BOXER punching arcade machine with digital score display" loading="lazy" />
+              </div>
+              <figcaption class="gallery-card-caption">
+                <h2 data-i18n="galP19Title">BOXER Punch Challenge</h2>
+                <p data-i18n="galP19Desc">Classic digital punching-bag strength challenge for teens and adults.</p>
+              </figcaption>
+            </button>
+          </figure>
+
+          <!-- Photo 20: Crazy Carnival Booth -->
+          <figure class="gallery-card reveal">
+            <button type="button" class="gallery-card-btn" data-index="19" aria-label="Open full view of Crazy Carnival Prize Games">
+              <div class="gallery-card-media">
+                <img src="gal-photo-20.jpg" alt="Crazy Carnival skill games booth with darts, ring toss, can knock-down, basketball, and plush prizes" loading="lazy" />
+              </div>
+              <figcaption class="gallery-card-caption">
+                <h2 data-i18n="galP20Title">Crazy Carnival Skill Booths</h2>
+                <p data-i18n="galP20Desc">Ring toss, darts, bottle knock-down, and mini basketball with superhero & teddy prizes.</p>
+              </figcaption>
+            </button>
+          </figure>
+
+          <!-- Photo 21: Claw Machines -->
+          <figure class="gallery-card reveal">
+            <button type="button" class="gallery-card-btn" data-index="20" aria-label="Open full view of Doll Park and Free Luck Claw Machines">
+              <div class="gallery-card-media">
+                <img src="gal-photo-21.jpg" alt="Doll Park and Free Luck glowing claw gift machines at Crazy World Fun Zone" loading="lazy" />
+              </div>
+              <figcaption class="gallery-card-caption">
+                <h2 data-i18n="galP21Title">Doll Park & Free Luck Claw Machines</h2>
+                <p data-i18n="galP21Desc">Colorful plush toy claw machines and gift-grabbers packed with soft toys & keychains.</p>
+              </figcaption>
+            </button>
+          </figure>
+
+          <!-- Photo 22: Sand House -->
+          <figure class="gallery-card reveal">
+            <button type="button" class="gallery-card-btn" data-index="21" aria-label="Open full view of Crazy World Sand House">
+              <div class="gallery-card-media">
+                <img src="gal-photo-22.jpg" alt="Crazy World Sand House kids play pit with slide, toy excavators, and trucks" loading="lazy" />
+              </div>
+              <figcaption class="gallery-card-caption">
+                <h2 data-i18n="galP22Title">Crazy World Sand House</h2>
+                <p data-i18n="galP22Desc">Clean glass-enclosed sand play pit with red slide, diggers, and toy jeeps near INOX.</p>
+              </figcaption>
+            </button>
+          </figure>
+
+          <!-- Photo 23: Turf Lane & Helicopter Ride -->
+          <figure class="gallery-card reveal">
+            <button type="button" class="gallery-card-btn" data-index="22" aria-label="Open full view of Green Turf Lane and Helicopter Ride">
+              <div class="gallery-card-media">
+                <img src="gal-photo-23.jpg" alt="Netted green turf activity lane with LED rainbow arches and kids helicopter ride" loading="lazy" />
+              </div>
+              <figcaption class="gallery-card-caption">
+                <h2 data-i18n="galP23Title">Turf Activity Lane & Helicopter Ride</h2>
+                <p data-i18n="galP23Desc">Netted green turf zone flanked by rainbow LED arches leading to the helicopter ride.</p>
+              </figcaption>
+            </button>
+          </figure>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Fullscreen Lightbox -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo Preview" hidden>
+    <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Close Preview">×</button>
+    <button type="button" class="lightbox-nav lightbox-prev" id="lightboxPrev" aria-label="Previous Photo">‹</button>
+    <div class="lightbox-stage">
+      <img src="" alt="" id="lightboxImg" />
+      <div class="lightbox-bar">
+        <div class="lightbox-caption">
+          <strong id="lightboxTitle"></strong>
+          <p id="lightboxDesc"></p>
+        </div>
+        <span class="lightbox-count" id="lightboxCount">1 / 7</span>
+      </div>
+    </div>
+    <button type="button" class="lightbox-nav lightbox-next" id="lightboxNext" aria-label="Next Photo">›</button>
+  </div>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img
+          src="logo.png"
+          alt="Crazy World Fun Zone"
+          class="footer-logo"
+        />
+        <p data-i18n="footerTag">2nd Floor, Reliance Mall, 150 Feet Ring Road, Rajkot, Gujarat – 360005</p>
+      </div>
+      <div class="footer-links">
+        <a href="index.html#attractions" data-i18n="navAttractions">Attractions</a>
+        <a href="gallery.html" data-i18n="navGallery">Gallery</a>
+        <a href="index.html#parties" data-i18n="navParties">Parties</a>
+        <a href="https://maps.app.goo.gl/2yBMwF1jMDzvSqGh9" target="_blank" rel="noopener noreferrer">Google Maps</a>
+      </div>
+      <div class="footer-social">
+        <a
+          href="https://www.instagram.com/crazyworld.rajkot?utm_source=ig_web_button_share_sheet&dmpr=ZDNlZDc0MzIxNw=="
+          target="_blank"
+          rel="noopener noreferrer"
+          class="insta-footer-pill"
+          aria-label="Follow Crazy World Rajkot on Instagram"
+        >
+          <span class="insta-badge insta-badge-sm" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="2.75" y="2.75" width="18.5" height="18.5" rx="5.5" stroke="#FFFFFF" stroke-width="2" />
+              <circle cx="12" cy="12" r="4.25" stroke="#FFFFFF" stroke-width="2" />
+              <circle cx="17.25" cy="6.75" r="1.25" fill="#FFFFFF" />
+            </svg>
+          </span>
+          <span class="insta-footer-text">
+            <strong>@crazyworld.rajkot</strong>
+            <small data-i18n="footerInstaFollow">Follow on Instagram ↗</small>
+          </span>
+        </a>
+      </div>
+      <p class="footer-copy">
+        © <span id="yearNow">2026</span> Crazy World Fun Zone, Rajkot. <span data-i18n="footerOpen">Open Daily 10:00 AM – 10:00 PM.</span>
+      </p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

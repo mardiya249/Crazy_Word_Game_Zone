@@ -1,0 +1,751 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Crazy World Fun Zone — Indoor Arcade & Kids Play Zone | Reliance Mall, Rajkot</title>
+  <link rel="icon" type="image/png" href="logo.png" />
+  <meta
+    name="description"
+    content="Crazy World Fun Zone at 2nd Floor, Reliance Mall, 150 Feet Ring Road, Rajkot. Arcade games, kids soft play area, kiddie rides, VR motion simulators & birthday celebrations. Open daily 10 AM – 10 PM."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Noto+Sans+Gujarati:wght@400;500;600;700&family=Outfit:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Ambient Background Glows -->
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="glow glow-cyan"></div>
+    <div class="glow glow-magenta"></div>
+    <div class="glow glow-gold"></div>
+  </div>
+
+  <!-- Navigation Header -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Crazy World Fun Zone Home">
+        <img
+          src="logo.png"
+          alt="Crazy World Fun Zone Logo"
+          class="brand-logo"
+        />
+        <span class="brand-text">
+          <small data-i18n="brandSub">Fun Zone • Rajkot</small>
+        </span>
+      </a>
+
+      <nav class="main-nav" id="mainNav" aria-label="Primary Navigation">
+        <a href="#attractions" data-i18n="navAttractions">Attractions</a>
+        <a href="gallery.html" data-i18n="navGallery">Gallery</a>
+        <a href="#parties" data-i18n="navParties">Parties & Outings</a>
+        <a href="#reviews" data-i18n="navReviews">Reviews</a>
+        <a href="#location" data-i18n="navLocation">Location & Hours</a>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          class="lang-toggle"
+          id="langToggle"
+          aria-label="Switch Language between English and Gujarati"
+        >
+          <span class="lang-pill active" data-lang="en">EN</span>
+          <span class="lang-pill" data-lang="gu">ગુજ</span>
+        </button>
+
+        <a href="tel:+917435086000" class="btn btn-primary btn-sm hide-mobile">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z" />
+          </svg>
+          <span data-i18n="ctaCall">Call Now</span>
+        </a>
+
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menuToggle"
+          aria-label="Toggle Menu"
+          aria-expanded="false"
+          aria-controls="mobileDrawer"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Drawer -->
+    <div class="mobile-drawer" id="mobileDrawer" hidden>
+      <a href="#attractions" data-i18n="navAttractions">Attractions</a>
+      <a href="gallery.html" data-i18n="navGallery">Gallery</a>
+      <a href="#parties" data-i18n="navParties">Parties & Outings</a>
+      <a href="#reviews" data-i18n="navReviews">Reviews</a>
+      <a href="#location" data-i18n="navLocation">Location & Hours</a>
+      <div class="mobile-drawer-cta">
+        <a href="tel:+917435086000" class="btn btn-primary btn-block" data-i18n="ctaCallFull">Call +91 74350 86000</a>
+        <a
+          href="https://maps.app.goo.gl/2yBMwF1jMDzvSqGh9"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn-outline btn-block"
+          data-i18n="ctaDirections"
+        >
+          Open in Google Maps
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="hero-badges">
+            <span class="badge badge-live" id="liveStatusBadge">
+              <span class="pulse-dot" aria-hidden="true"></span>
+              <span id="liveStatusText" data-i18n="statusChecking">Open Daily • 10 AM – 10 PM</span>
+            </span>
+            <span class="badge badge-rating">
+              <svg class="icon-star" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />
+              </svg>
+              <span>4.9 ★ Google Maps</span>
+            </span>
+          </div>
+
+          <h1 class="hero-title">
+            <span data-i18n="heroTitleLine1">Rajkot's Vibrant Indoor</span>
+            <span class="gradient-text" data-i18n="heroTitleLine2">Arcade & Family Fun Zone</span>
+          </h1>
+
+          <p class="hero-desc" data-i18n="heroDesc">
+            Located on the 2nd Floor of Reliance Mall, 150 Feet Ring Road — step into nonstop arcade gaming, safe kids' soft play, kiddie rides, and interactive VR experiences for the whole family.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#attractions" class="btn btn-primary btn-lg">
+              <span data-i18n="heroBtnExplore">Explore Attractions</span>
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M5 12h14M12 5l7 7-7 7" />
+              </svg>
+            </a>
+            <a
+              href="https://maps.app.goo.gl/2yBMwF1jMDzvSqGh9"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-outline btn-lg"
+            >
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                <circle cx="12" cy="10" r="3" />
+              </svg>
+              <span data-i18n="ctaDirections">Get Directions</span>
+            </a>
+          </div>
+
+          <div class="hero-meta">
+            <div class="meta-item">
+              <span class="meta-label" data-i18n="metaLocationLabel">Mall Location</span>
+              <span class="meta-value" data-i18n="metaLocationVal">2nd Floor, Reliance Mall</span>
+            </div>
+            <div class="meta-divider" aria-hidden="true"></div>
+            <div class="meta-item">
+              <span class="meta-label" data-i18n="metaAreaLabel">Neighborhood</span>
+              <span class="meta-value" data-i18n="metaAreaVal">150 Ft Ring Rd, Karan Park</span>
+            </div>
+            <div class="meta-divider" aria-hidden="true"></div>
+            <div class="meta-item">
+              <span class="meta-label" data-i18n="metaHoursLabel">Daily Timings</span>
+              <span class="meta-value">10:00 AM – 10:00 PM</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="visual-frame">
+            <img
+              src="hero-arcade.jpg"
+              alt="Crazy World Fun Zone indoor arcade and neon gaming area inside Reliance Mall Rajkot"
+              class="hero-img"
+              loading="eager"
+            />
+            <div class="floating-card floating-card-top">
+              <span class="fc-icon" aria-hidden="true">🕹️</span>
+              <div>
+                <strong data-i18n="fcArcadeTitle">All-Ages Indoor Fun</strong>
+                <small data-i18n="fcArcadeSub">Arcade • Soft Play • VR Rides</small>
+              </div>
+            </div>
+            <div class="floating-card floating-card-bottom">
+              <span class="fc-icon" aria-hidden="true">📍</span>
+              <div>
+                <strong>Reliance Mall, Rajkot</strong>
+                <small>22.2793° N, 70.7772° E</small>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Quick Facts Strip (Verified Google Maps & Local Listing Data) -->
+    <section class="quick-facts" aria-label="Venue Highlights">
+      <div class="container facts-grid">
+        <article class="fact-card reveal">
+          <div class="fact-icon fact-cyan" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+              <circle cx="12" cy="10" r="3" />
+            </svg>
+          </div>
+          <div>
+            <h2 data-i18n="factAddressTitle">Prime Mall Address</h2>
+            <p data-i18n="factAddressText">2nd Floor, Reliance Mall, 150 Feet Ring Road, Karan Park / University Rd, Rajkot 360005</p>
+          </div>
+        </article>
+
+        <article class="fact-card reveal">
+          <div class="fact-icon fact-gold" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="12" cy="12" r="10" />
+              <polyline points="12 6 12 12 16 14" />
+            </svg>
+          </div>
+          <div>
+            <h2 data-i18n="factHoursTitle">Open All 7 Days</h2>
+            <p data-i18n="factHoursText">Monday – Sunday: 10:00 AM to 10:00 PM (Ideal for evening & weekend outings)</p>
+          </div>
+        </article>
+
+        <article class="fact-card reveal">
+          <div class="fact-icon fact-magenta" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z" />
+            </svg>
+          </div>
+          <div>
+            <h2 data-i18n="factPhoneTitle">Direct Inquiries</h2>
+            <p>
+              <a href="tel:+917435086000" class="inline-link">+91 74350 86000</a>
+              <span data-i18n="factPhoneNote"> — Call or visit the 2nd Floor counter for play cards & packages.</span>
+            </p>
+          </div>
+        </article>
+
+        <article class="fact-card reveal">
+          <div class="fact-icon fact-emerald" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+            </svg>
+          </div>
+          <div>
+            <h2 data-i18n="factRatingTitle">4.9 ★ Loved by Families</h2>
+            <p data-i18n="factRatingText">Highly rated on Google Maps (29+ reviews) for safe kids' play and fun arcade vibes.</p>
+          </div>
+        </article>
+      </div>
+
+      <!-- About & Social Follow Strip -->
+      <div class="container">
+        <a
+          href="https://www.instagram.com/crazyworld.rajkot?utm_source=ig_web_button_share_sheet&dmpr=ZDNlZDc0MzIxNw=="
+          target="_blank"
+          rel="noopener noreferrer"
+          class="about-insta-bar reveal"
+          aria-label="Follow Crazy World Fun Zone Rajkot on Instagram"
+        >
+          <div class="about-insta-left">
+            <span class="insta-badge" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect x="2.75" y="2.75" width="18.5" height="18.5" rx="5.5" stroke="#FFFFFF" stroke-width="2" />
+                <circle cx="12" cy="12" r="4.25" stroke="#FFFFFF" stroke-width="2" />
+                <circle cx="17.25" cy="6.75" r="1.25" fill="#FFFFFF" />
+              </svg>
+            </span>
+            <div>
+              <span class="about-insta-eyebrow" data-i18n="aboutInstaEyebrow">About Crazy World • Official Instagram</span>
+              <h2 data-i18n="aboutInstaTitle">See Latest Rides, Reels & Weekend Fun on @crazyworld.rajkot</h2>
+              <p data-i18n="aboutInstaDesc">Follow our official business page for new arcade launches, birthday celebration clips, and special Mall offers.</p>
+            </div>
+          </div>
+          <span class="btn-insta">
+            <span data-i18n="instaFollowBtn">Follow @crazyworld.rajkot</span>
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M7 17L17 7M7 7h10v10" />
+            </svg>
+          </span>
+        </a>
+      </div>
+    </section>
+
+    <!-- Attractions & Zones -->
+    <section class="section" id="attractions">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="eyebrow" data-i18n="attractionsEyebrow">PLAY • RIDE • COMPETE</span>
+            <h2 class="section-title" data-i18n="attractionsTitle">Zones & Attractions Inside Crazy World</h2>
+            <p class="section-subtitle" data-i18n="attractionsSubtitle">
+              Whether you're stopping by before a movie at INOX, shopping at Reliance Mall, or planning a dedicated family evening, there's excitement for toddlers, kids, and teens alike.
+            </p>
+          </div>
+
+          <div class="filter-tabs" role="tablist" aria-label="Filter Attractions">
+            <button type="button" class="filter-btn active" data-filter="all" data-i18n="filterAll">All Zones</button>
+            <button type="button" class="filter-btn" data-filter="arcade" data-i18n="filterArcade">Arcade</button>
+            <button type="button" class="filter-btn" data-filter="kids" data-i18n="filterKids">Kids Play</button>
+            <button type="button" class="filter-btn" data-filter="vr" data-i18n="filterVR">VR & Rides</button>
+          </div>
+        </div>
+
+        <div class="attractions-grid" id="attractionsGrid">
+          <!-- Card 1: Arcade & Video Games -->
+          <article class="zone-card reveal" data-category="arcade">
+            <div class="zone-media">
+              <img
+                src="arcade-real-1.jpg"
+                alt="Crazy World Fun Zone indoor arcade and redemption games floor in Rajkot"
+                loading="lazy"
+              />
+              <span class="zone-tag tag-cyan" data-i18n="tagArcade">Arcade Zone</span>
+              <div class="zone-gallery-dots" role="group" aria-label="Arcade & Redemption Photos">
+                <button
+                  type="button"
+                  class="gallery-dot active"
+                  data-img="arcade-real-1.jpg"
+                  data-alt="Crazy World Fun Zone indoor arcade and redemption games floor in Rajkot"
+                  aria-label="Photo 1 of Arcade & Redemption Games"
+                >1</button>
+                <button
+                  type="button"
+                  class="gallery-dot"
+                  data-img="arcade-real-2.jpg"
+                  data-alt="AIR FX Air Hockey tables and arcade machines inside Crazy World Fun Zone"
+                  aria-label="Photo 2 of Arcade & Redemption Games"
+                >2</button>
+              </div>
+            </div>
+            <div class="zone-body">
+              <h3 data-i18n="zone1Title">Arcade & Redemption Games</h3>
+              <p data-i18n="zone1Desc">
+                Classic and modern arcade cabinets, racing games, skill challenges, and interactive video games designed for friendly competition and high-score thrills.
+              </p>
+              <ul class="zone-highlights">
+                <li data-i18n="zone1Item1">Racing & sports simulators</li>
+                <li data-i18n="zone1Item2">Interactive skill & prize games</li>
+                <li data-i18n="zone1Item3">Great for kids, teens & parents</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Card 2: Kids Soft Play Area -->
+          <article class="zone-card reveal" data-category="kids">
+            <div class="zone-media">
+              <img
+                id="kidsZoneImg"
+                src="kids-playzone.jpg"
+                alt="Crazy World Kids & Toddlers soft play area with colorful fence, LED arches, ball pit, and toddler playhouse"
+                loading="lazy"
+              />
+              <span class="zone-tag tag-gold" data-i18n="tagKids">Kids & Toddlers</span>
+              <div class="zone-gallery-dots" role="group" aria-label="Kids Play Area Photos">
+                <button
+                  type="button"
+                  class="gallery-dot active"
+                  data-img="kids-playzone.jpg"
+                  data-alt="Crazy World Kids & Toddlers soft play area with colorful fence, LED arches, ball pit, and toddler playhouse"
+                  aria-label="Photo 1 of Kids & Toddlers Play Area"
+                >1</button>
+                <button
+                  type="button"
+                  class="gallery-dot"
+                  data-img="kids-playzone-2.jpg"
+                  data-alt="Inside view of Crazy World Kids & Toddlers zone with ball pit, palm tree, and toddler slides"
+                  aria-label="Photo 2 of Kids & Toddlers Play Area"
+                >2</button>
+              </div>
+            </div>
+            <div class="zone-body">
+              <h3 data-i18n="zone2Title">Safe Kids Soft-Play Area</h3>
+              <p data-i18n="zone2Desc">
+                A colorful, cushioned indoor play environment featuring soft-play obstacles, slides, and toddler-friendly rides inside cool air-conditioned mall comfort.
+              </p>
+              <ul class="zone-highlights">
+                <li data-i18n="zone2Item1">Cushioned slides & soft structures</li>
+                <li data-i18n="zone2Item2">Toddler-friendly kiddie rides</li>
+                <li data-i18n="zone2Item3">Supervised indoor mall setting</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Card 3: VR & Motion Rides -->
+          <article class="zone-card reveal" data-category="vr">
+            <div class="zone-media">
+              <img
+                src="vr-real-1.jpg"
+                alt="Crazy World 3-seat VR Motion Simulator and VR Play Station in Rajkot"
+                loading="lazy"
+              />
+              <span class="zone-tag tag-magenta" data-i18n="tagVR">VR & Motion</span>
+              <div class="zone-gallery-dots" role="group" aria-label="VR & Motion Simulator Photos">
+                <button
+                  type="button"
+                  class="gallery-dot active"
+                  data-img="vr-real-1.jpg"
+                  data-alt="Crazy World 3-seat VR Motion Simulator and VR Play Station in Rajkot"
+                  aria-label="Photo 1 of VR & Motion Simulators"
+                >1</button>
+                <button
+                  type="button"
+                  class="gallery-dot"
+                  data-img="vr-real-2.jpg"
+                  data-alt="Close-up of the 3-seat VR Motion Simulator at Crazy World Fun Zone"
+                  aria-label="Photo 2 of VR & Motion Simulators"
+                >2</button>
+              </div>
+            </div>
+            <div class="zone-body">
+              <h3 data-i18n="zone3Title">VR & Motion Simulators</h3>
+              <p data-i18n="zone3Desc">
+                Step into immersive virtual reality rides and dynamic motion-based attractions that bring fast-paced adventures to life for older kids and teens.
+              </p>
+              <ul class="zone-highlights">
+                <li data-i18n="zone3Item1">Immersive Virtual Reality experiences</li>
+                <li data-i18n="zone3Item2">Motion-synchronized ride seats</li>
+                <li data-i18n="zone3Item3">Popular weekend crowd-pleaser</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Birthday Parties & Group Outings -->
+    <section class="section section-alt" id="parties">
+      <div class="container party-grid">
+        <div class="party-info reveal">
+          <span class="eyebrow" data-i18n="partyEyebrow">CELEBRATIONS & GROUPS</span>
+          <h2 class="section-title" data-i18n="partyTitle">Plan a Birthday Party or Group Outing</h2>
+          <p class="section-subtitle" data-i18n="partySubtitle">
+            Looking to host a fun-filled kids' birthday celebration or school/family group outing in Rajkot? Send an inquiry directly via WhatsApp or visit our 2nd Floor counter at Reliance Mall to customize your package.
+          </p>
+
+          <div class="party-perks">
+            <div class="perk-item">
+              <span class="perk-icon" aria-hidden="true">🎂</span>
+              <div>
+                <h3 data-i18n="perk1Title">Custom Kids' Packages</h3>
+                <p data-i18n="perk1Desc">Tailored game-card & soft-play slots discussed directly with our floor manager.</p>
+              </div>
+            </div>
+            <div class="perk-item">
+              <span class="perk-icon" aria-hidden="true">❄️</span>
+              <div>
+                <h3 data-i18n="perk2Title">All-Weather AC Indoor Venue</h3>
+                <p data-i18n="perk2Desc">Rain or summer heat, enjoy comfortable indoor mall parking & AC facilities.</p>
+              </div>
+            </div>
+            <div class="perk-item">
+              <span class="perk-icon" aria-hidden="true">🤝</span>
+              <div>
+                <h3 data-i18n="perk3Title">Direct Counter & Phone Support</h3>
+                <p data-i18n="perk3Desc">Confirm slots, decor guidelines & group pricing directly on +91 74350 86000.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Interactive WhatsApp Inquiry Builder -->
+        <div class="inquiry-card reveal">
+          <div class="inquiry-header">
+            <h3 data-i18n="formTitle">Quick Party & Booking Inquiry</h3>
+            <p data-i18n="formSub">Fill in your details to prepare an instant WhatsApp message for Crazy World Fun Zone.</p>
+          </div>
+
+          <form id="partyInquiryForm" class="inquiry-form">
+            <div class="form-group">
+              <label for="guestName" data-i18n="labelName">Your Name</label>
+              <input type="text" id="guestName" name="guestName" placeholder="e.g., Aarav Patel" required />
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="occasionType" data-i18n="labelOccasion">Occasion</label>
+                <select id="occasionType" name="occasionType">
+                  <option value="Kids Birthday Party" data-i18n="optBirthday">Kids Birthday Party</option>
+                  <option value="Family Weekend Outing" data-i18n="optFamily">Family Weekend Outing</option>
+                  <option value="School / Group Visit" data-i18n="optSchool">School / Group Visit</option>
+                  <option value="Play Card & Price Inquiry" data-i18n="optPrice">Play Card & Price Inquiry</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="guestCount" data-i18n="labelGuests">Approx. Kids / Guests</label>
+                <input type="number" id="guestCount" name="guestCount" min="1" max="200" value="15" required />
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="visitDate" data-i18n="labelDate">Preferred Date</label>
+                <input type="date" id="visitDate" name="visitDate" />
+              </div>
+              <div class="form-group">
+                <label for="visitTime" data-i18n="labelTime">Preferred Time</label>
+                <select id="visitTime" name="visitTime">
+                  <option value="Morning (10 AM - 1 PM)">Morning (10 AM – 1 PM)</option>
+                  <option value="Afternoon (1 PM - 5 PM)">Afternoon (1 PM – 5 PM)</option>
+                  <option value="Evening (5 PM - 10 PM)" selected>Evening (5 PM – 10 PM)</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="notes" data-i18n="labelNotes">Special Notes (Optional)</label>
+              <textarea id="notes" name="notes" rows="2" placeholder="Age group, soft play interest, VR games, etc."></textarea>
+            </div>
+
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary btn-block">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
+                </svg>
+                <span data-i18n="btnSendWA">Send via WhatsApp (+91 74350 86000)</span>
+              </button>
+              <button type="button" id="copyInquiryBtn" class="btn btn-outline btn-block" data-i18n="btnCopyMsg">
+                Copy Message Details
+              </button>
+            </div>
+            <p class="form-feedback" id="formFeedback" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Visitor Highlights & Google Rating -->
+    <section class="section" id="reviews">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="eyebrow" data-i18n="reviewsEyebrow">COMMUNITY FEEDBACK</span>
+            <h2 class="section-title" data-i18n="reviewsTitle">Why Rajkot Families Love Crazy World</h2>
+            <p class="section-subtitle" data-i18n="reviewsSubtitle">
+              Rated 4.9 ★ on Google Maps (29+ reviews) by local visitors for fun arcade games, toddler-safe play zones, and Reliance Mall convenience.
+            </p>
+          </div>
+          <a
+            href="https://maps.app.goo.gl/2yBMwF1jMDzvSqGh9"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-outline"
+            data-i18n="btnViewReviews"
+          >
+            View Live Google Maps Reviews
+          </a>
+        </div>
+
+        <div class="reviews-grid">
+          <article class="review-card reveal">
+            <div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <h3 data-i18n="rev1Title">Perfect Weekend Spot Inside Reliance Mall</h3>
+            <p data-i18n="rev1Body">
+              Visitors highlight how convenient it is to let children enjoy rides and video games on the 2nd floor while shopping or catching a movie at Reliance Mall.
+            </p>
+            <div class="review-meta">
+              <span data-i18n="revSourceGoogle">Google Maps Highlight</span>
+              <span>150 Ft Ring Rd</span>
+            </div>
+          </article>
+
+          <article class="review-card reveal">
+            <div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <h3 data-i18n="rev2Title">Safe & Engaging Kids' Play Area</h3>
+            <p data-i18n="rev2Body">
+              Parents appreciate the indoor soft-play structures, slides, and toddler-friendly rides that keep younger kids active in a comfortable AC setting.
+            </p>
+            <div class="review-meta">
+              <span data-i18n="revSourceFamily">Family Visitor Highlight</span>
+              <span>Karan Park / University Rd</span>
+            </div>
+          </article>
+
+          <article class="review-card reveal">
+            <div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <h3 data-i18n="rev3Title">Arcade Games & VR Thrills</h3>
+            <p data-i18n="rev3Body">
+              From classic redemption machines to motion & VR rides, there's a lively mix of games for kids and teens every day from 10 AM to 10 PM.
+            </p>
+            <div class="review-meta">
+              <span data-i18n="revSourceRating">4.9 ★ Google Rating</span>
+              <span>29+ Reviews</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Location, Map & Opening Hours -->
+    <section class="section section-alt" id="location">
+      <div class="container location-grid">
+        <div class="location-details reveal">
+          <span class="eyebrow" data-i18n="locEyebrow">VISIT US TODAY</span>
+          <h2 class="section-title" data-i18n="locTitle">Find Crazy World Fun Zone in Rajkot</h2>
+          <p class="section-subtitle" data-i18n="locSubtitle">
+            Easy access from 150 Feet Ring Road, University Road, and Nana Mava. Head straight to the 2nd Floor inside Reliance Mall!
+          </p>
+
+          <div class="info-list">
+            <div class="info-row">
+              <strong data-i18n="infoAddrLabel">Address</strong>
+              <span data-i18n="infoAddrVal">2nd Floor, Reliance Mall, 150 Feet Ring Road, Karan Park / University Road Area, Rajkot, Gujarat – 360005</span>
+            </div>
+            <div class="info-row">
+              <strong data-i18n="infoPhoneLabel">Phone</strong>
+              <span><a href="tel:+917435086000" class="inline-link">+91 74350 86000</a></span>
+            </div>
+            <div class="info-row">
+              <strong data-i18n="infoInstaLabel">Instagram</strong>
+              <span>
+                <a
+                  href="https://www.instagram.com/crazyworld.rajkot?utm_source=ig_web_button_share_sheet&dmpr=ZDNlZDc0MzIxNw=="
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="insta-inline-link"
+                >
+                  <span class="insta-badge insta-badge-sm" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <rect x="2.75" y="2.75" width="18.5" height="18.5" rx="5.5" stroke="#FFFFFF" stroke-width="2" />
+                      <circle cx="12" cy="12" r="4.25" stroke="#FFFFFF" stroke-width="2" />
+                      <circle cx="17.25" cy="6.75" r="1.25" fill="#FFFFFF" />
+                    </svg>
+                  </span>
+                  <span>@crazyworld.rajkot ↗</span>
+                </a>
+              </span>
+            </div>
+            <div class="info-row">
+              <strong data-i18n="infoCoordsLabel">GPS Coordinates</strong>
+              <span>22.2793332° N, 70.7771854° E</span>
+            </div>
+          </div>
+
+          <!-- 7-Day Timings Table -->
+          <div class="hours-box">
+            <div class="hours-head">
+              <h3 data-i18n="hoursHeading">Weekly Opening Hours</h3>
+              <span class="hours-badge" id="hoursTodayBadge">Today: 10:00 AM – 10:00 PM</span>
+            </div>
+            <ul class="hours-list" id="hoursList">
+              <li data-day="1"><span data-i18n="dayMon">Monday</span><span>10:00 AM – 10:00 PM</span></li>
+              <li data-day="2"><span data-i18n="dayTue">Tuesday</span><span>10:00 AM – 10:00 PM</span></li>
+              <li data-day="3"><span data-i18n="dayWed">Wednesday</span><span>10:00 AM – 10:00 PM</span></li>
+              <li data-day="4"><span data-i18n="dayThu">Thursday</span><span>10:00 AM – 10:00 PM</span></li>
+              <li data-day="5"><span data-i18n="dayFri">Friday</span><span>10:00 AM – 10:00 PM</span></li>
+              <li data-day="6"><span data-i18n="daySat">Saturday</span><span>10:00 AM – 10:00 PM</span></li>
+              <li data-day="0"><span data-i18n="daySun">Sunday</span><span>10:00 AM – 10:00 PM</span></li>
+            </ul>
+          </div>
+
+          <div class="location-actions">
+            <a
+              href="https://maps.app.goo.gl/2yBMwF1jMDzvSqGh9"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-primary"
+              data-i18n="btnGoogleMaps"
+            >
+              Open Google Maps Directions
+            </a>
+            <a href="tel:+917435086000" class="btn btn-outline" data-i18n="btnCallCounter">Call +91 74350 86000</a>
+            <a
+              href="https://www.instagram.com/crazyworld.rajkot?utm_source=ig_web_button_share_sheet&dmpr=ZDNlZDc0MzIxNw=="
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn-insta"
+            >
+              <span class="insta-badge insta-badge-sm" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <rect x="2.75" y="2.75" width="18.5" height="18.5" rx="5.5" stroke="#FFFFFF" stroke-width="2" />
+                  <circle cx="12" cy="12" r="4.25" stroke="#FFFFFF" stroke-width="2" />
+                  <circle cx="17.25" cy="6.75" r="1.25" fill="#FFFFFF" />
+                </svg>
+              </span>
+              <span data-i18n="btnInstagram">Instagram</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="map-wrapper reveal">
+          <div class="map-frame">
+            <iframe
+              title="Crazy World Fun Zone Google Maps Location"
+              src="https://maps.google.com/maps?q=22.2793332,70.7771854+(Crazy+World+Fun+Zone)&hl=en&z=16&output=embed"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              allowfullscreen
+            ></iframe>
+          </div>
+          <div class="map-caption">
+            <span>📍 Crazy World Fun Zone — Reliance Mall, 150 Feet Ring Road, Rajkot</span>
+            <a href="https://maps.app.goo.gl/2yBMwF1jMDzvSqGh9" target="_blank" rel="noopener noreferrer">maps.app.goo.gl ↗</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img
+          src="logo.png"
+          alt="Crazy World Fun Zone"
+          class="footer-logo"
+        />
+        <p data-i18n="footerTag">2nd Floor, Reliance Mall, 150 Feet Ring Road, Rajkot, Gujarat – 360005</p>
+      </div>
+      <div class="footer-links">
+        <a href="#attractions" data-i18n="navAttractions">Attractions</a>
+        <a href="gallery.html" data-i18n="navGallery">Gallery</a>
+        <a href="#parties" data-i18n="navParties">Parties</a>
+        <a href="#reviews" data-i18n="navReviews">Reviews</a>
+        <a href="https://maps.app.goo.gl/2yBMwF1jMDzvSqGh9" target="_blank" rel="noopener noreferrer">Google Maps</a>
+      </div>
+      <div class="footer-social">
+        <a
+          href="https://www.instagram.com/crazyworld.rajkot?utm_source=ig_web_button_share_sheet&dmpr=ZDNlZDc0MzIxNw=="
+          target="_blank"
+          rel="noopener noreferrer"
+          class="insta-footer-pill"
+          aria-label="Follow Crazy World Rajkot on Instagram"
+        >
+          <span class="insta-badge insta-badge-sm" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="2.75" y="2.75" width="18.5" height="18.5" rx="5.5" stroke="#FFFFFF" stroke-width="2" />
+              <circle cx="12" cy="12" r="4.25" stroke="#FFFFFF" stroke-width="2" />
+              <circle cx="17.25" cy="6.75" r="1.25" fill="#FFFFFF" />
+            </svg>
+          </span>
+          <span class="insta-footer-text">
+            <strong>@crazyworld.rajkot</strong>
+            <small data-i18n="footerInstaFollow">Follow on Instagram ↗</small>
+          </span>
+        </a>
+      </div>
+      <p class="footer-copy">
+        © <span id="yearNow">2026</span> Crazy World Fun Zone, Rajkot. <span data-i18n="footerOpen">Open Daily 10:00 AM – 10:00 PM.</span>
+      </p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
